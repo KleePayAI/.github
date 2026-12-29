@@ -1,8 +1,5 @@
 # KleePay Growth
 
-[KleePay](https://kleepay.ai/) is a stablecoin card for AI subscriptions and everyday purchases. You can pay for your AI tools and your morning coffee from the same USDT or USDC balance.
+We build campaign sites, AI tools, and automations for [KleePay](https://kleepay.ai/).
 
-We’re the Growth team at KleePay. We build campaign pages that show where the card comes in handy, write guides that walk new users through their first payment, and test ways to make repeat purchases easier.
-
-[Explore KleePay](https://kleepay.ai/) · [Follow @kleepay on X](https://x.com/kleepay) · [Visit KleePay on GitHub](https://github.com/KleePay)
-
+[Website](https://kleepay.ai/) | [X](https://x.com/kleepay) | [GitHub](https://github.com/KleePay)
