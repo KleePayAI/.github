@@ -1,5 +1,3 @@
-[![KleePay stablecoin card for AI spend](https://raw.githubusercontent.com/KleePayAI/.github/main/profile/kleepay.png)](https://kleepay.ai/)
-
 # KleePay Growth
 
 [KleePay](https://kleepay.ai/) is a stablecoin card for AI subscriptions and everyday purchases. You can pay for your AI tools and your morning coffee from the same USDT or USDC balance.
